@@ -1,4 +1,4 @@
-# **Car Troubles**
+# **Bat'leth PCB**
 
 ### These PCBs are fully tested - Confirmed working!
 
@@ -6,8 +6,9 @@ Born from an absurd idea of how I can make 30% and 40% users happy with one boar
 
 Car Troubles is:
 - Integrated STM32F072
-- 10u/12.75u hybrid layout
+- 10u unibody split treadstone layout
 - Forced solder
+- Forced layout
 
 
 ### In this repo you will find:
@@ -17,18 +18,18 @@ Car Troubles is:
 - STEP model of PCB
 - Edgecuts
 - Firmware BIN and source
-- Full build pictures
+- Full build picture
 ```
 
 
 ### KLC layout
-![KLC layout]()
+![KLC layout](https://github.com/DashDashUnderscoreDash/Bat-leth-PCB/blob/main/Images/Bat'leth%20KLC.webp)
 
 ### PCB front (STILL NEED TO TAKE THESE PICS)
-![PCB Front]()
+![PCB Front](https://github.com/DashDashUnderscoreDash/Bat-leth-PCB/blob/main/Images/Bat_leth%2BFront%2B-%2B169%2B-%2B1080.webp)
 
 ### Full build front
-![PCB Front]()
+![PCB Front](https://github.com/DashDashUnderscoreDash/Bat-leth-PCB/blob/main/Images/Bat'leth%203%20-%20169%20-%201080.png)
 
 ### Full build back
 ![PCB Front]()
