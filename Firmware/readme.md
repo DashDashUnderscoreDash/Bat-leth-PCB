@@ -1,7 +1,6 @@
-# Car Troubles - Dashkeebs
+# Bat'leth
 
-4x12 (48-key + layout options) keyboard by Dashkeebs. STM32F072CBT6, Vial, 8 layers, no unlock combo.
+36-key 10u WKL unibody split by [Dashkeebs](https://dashkeebs.com). STM32F072CBT6, Vial.
 
-Build: `make dashkeebs/car_troubles:vial`
-
-Bootloader: hold BOOT0 and tap RESET (or hold Esc while plugging in, bootmagic), then flash the .bin with QMK Toolbox (STM32 DFU).
+* Build: `make dashkeebs/batleth:vial`
+* Bootloader: hold the BOOT button and tap RESET, or hold Q (top-left key) while plugging in.
