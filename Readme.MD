@@ -1,15 +1,13 @@
-# **Bat'leth**
+# **Car Troubles**
 
-### These PCBs are fully tested and have had multiple runs - Confirmed working!
+### These PCBs are fully tested - Confirmed working!
 
-Bat'leth is:
+Born from an absurd idea of how I can make 30% and 40% users happy with one board I came up with this nonsense! With a 10u uniform stagger main area and 0.5u exploded mods to make it a uniform minivan this should be able to please most people. 30s users get a bunch of macro keys so it can be a productivity board. Curious to see how people like it!
+
+Car Troubles is:
 - Integrated STM32F072
-- 10u treadstone layout
-- Unibody split layout
-- Forced layout, forced solder
-- Mounting needs to be handled by the plate
-
-Shoutout [Ottimo](https://github.com/subottimale) for suggesting the name/theme based off the shape of the PCB
+- 10u/12.75u hybrid layout
+- Forced solder
 
 
 ### In this repo you will find:
@@ -19,16 +17,18 @@ Shoutout [Ottimo](https://github.com/subottimale) for suggesting the name/theme 
 - STEP model of PCB
 - Edgecuts
 - Firmware BIN and source
+- Full build pictures
 ```
-
-VIAL firmware commissioned by [Moinboards.](https://moinboards.de/) Thank you again so much!
 
 
 ### KLC layout
-![KLC layout](https://github.com/DashDashUnderscoreDash/Bat-leth-PCB/blob/main/Images/Bat'leth%20KLC.jpg?raw=true)
+![KLC layout]()
 
-### PCB front
-![PCB Front](https://github.com/DashDashUnderscoreDash/Bat-leth-PCB/blob/main/Images/Bat'leth%20Front%20-%20169%20-%201080.png)
+### PCB front (STILL NEED TO TAKE THESE PICS)
+![PCB Front]()
 
-### Full build
-![PCB Front](https://github.com/DashDashUnderscoreDash/Bat-leth-PCB/blob/main/Images/Bat'leth%203%20-%20169%20-%201080.png)
+### Full build front
+![PCB Front]()
+
+### Full build back
+![PCB Front]()
