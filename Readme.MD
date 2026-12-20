@@ -30,6 +30,3 @@ Car Troubles is:
 
 ### Full build front
 ![PCB Front](https://github.com/DashDashUnderscoreDash/Bat-leth-PCB/blob/main/Images/Bat'leth%203%20-%20169%20-%201080.png)
-
-### Full build back
-![PCB Front]()
